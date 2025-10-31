@@ -1,0 +1,50 @@
+{
+  "site": {
+    "title": "Martin Mooradian | Commercial Real Estate",
+    "description": "Expert commercial real estate services - office spaces, retail locations, and investment properties",
+    "colors": {
+      "primary": "#000000",
+      "accent": "#00ff00",
+      "text": "#ffffff"
+    }
+  },
+  "hero": {
+    "headline": "ELEVATE YOUR BUSINESS WITH THE RIGHT SPACE",
+    "subheadline": "Expert commercial real estate solutions for ambitious businesses",
+    "ctaText": "LET'S TALK",
+    "ctaLink": "#contact"
+  },
+  "agent": {
+    "name": "Martin Mooradian",
+    "title": "Commercial Real Estate Specialist",
+    "photo": "assets/images/martin-mooradian-headshot.jpg",
+    "bio": "I help businesses find spaces that drive growth. With deep market knowledge and a results-driven approach, I specialize in connecting companies with the perfect commercial properties. Whether you're expanding, relocating, or investing, I deliver real solutions that make an impact.",
+    "credentials": [
+      "Licensed Real Estate Broker",
+      "Commercial Property Specialist",
+      "Investment Advisory Expert"
+    ]
+  },
+  "contact": {
+    "phone": "(555) 123-4567",
+    "email": "martin@example.com",
+    "address": {
+      "street": "123 Main Street, Suite 100",
+      "city": "Your City",
+      "state": "CA",
+      "zip": "12345"
+    },
+    "social": {
+      "linkedin": "https://linkedin.com/in/martinmooradian"
+    }
+  },
+  "subscribe": {
+    "description": "Get exclusive market insights, new listings, and commercial real estate opportunities delivered straight to your inbox.",
+    "buttonText": "SUBSCRIBE NOW",
+    "privacyNote": "We respect your privacy. Unsubscribe anytime."
+  },
+  "footer": {
+    "copyright": "© {year} Martin Mooradian Real Estate. All rights reserved.",
+    "license": "DRE #12345678"
+  }
+}

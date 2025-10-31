@@ -1,0 +1,24 @@
+<svg width="800" height="800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="800" fill="#e8f4f8"/>
+  
+  <!-- Circle background for profile -->
+  <circle cx="400" cy="400" r="300" fill="#ffffff" opacity="0.9"/>
+  
+  <!-- Person icon -->
+  <g transform="translate(400, 400)">
+    <!-- Head -->
+    <circle cx="0" cy="-50" r="80" fill="#4a5568"/>
+    
+    <!-- Body -->
+    <ellipse cx="0" cy="120" rx="120" ry="150" fill="#4a5568"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="400" y="680" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="32" fill="#1a202c" text-anchor="middle" font-weight="600">
+    Your Photo Here
+  </text>
+  <text x="400" y="720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" fill="#4a5568" text-anchor="middle">
+    Replace with agent-photo.jpg (800x800px)
+  </text>
+</svg>
